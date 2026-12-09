@@ -1,4 +1,4 @@
-def ackermann(m: int, n: int) -> int:
+def ackermann(m, n):
     if m == 0:
         return n + 1
     elif m > 0 and n == 0:

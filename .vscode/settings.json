@@ -4,5 +4,6 @@
     "python.terminal.activateEnvironment": true,
     "python.testing.pytestEnabled": true,
     "python.testing.unittestEnabled": false,
-    "python.testing.cwd": "${workspaceFolder}"
+    "python.testing.cwd": "${workspaceFolder}",
+    "cmake.sourceDirectory": "C:/Users/roels/OneDrive/Documents/GitHub/Ba1-Informatica/kwartiel_2/programmeren_in_c"
 }

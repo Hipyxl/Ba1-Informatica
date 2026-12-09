@@ -3,7 +3,7 @@
 from random import randint
 
 # TODO: Importeer hier de nodige functie uit jouw opgave 2.10 module
-
+from ..quick_sort import quick_sort
 
 def _generate_big_list(size: int) -> list[int]:
     """Genereert een grote lijst met willekeurige gehele getallen voor testdoeleinden.
