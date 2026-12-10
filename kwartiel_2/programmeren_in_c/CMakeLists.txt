@@ -7,5 +7,8 @@ set(CMAKE_C_STANDARD 17)
 file(GLOB SOURCES CONFIGURE_DEPENDS "${CMAKE_SOURCE_DIR}/*.c")
 foreach(src ${SOURCES})
     get_filename_component(name ${src} NAME_WE)
-    add_executable(${name} ${src})
+    add_executable(${name} ${src}
+            les_3/oef_4_3_2.c
+            les_3/oef_4_3_2.c
+            les_3/oef_4_3_2.c)
 endforeach()
